@@ -52,7 +52,7 @@ Voyager 1 en Wikipedia
 | Lo que tarda su señal en llegar | aproximadamente 24 horas |
 | Años de viaje | 49 años |
 
-![En esta imagen s puede apreciar el Voyager](capturas/Voyager_probe.jpg){: width="300"}
+![En esta imagen se puede apreciar el Voyager](capturas/Voyager_probe.jpg){: width="300"}
 *Imagen: NASA, [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)*
 
 - **Lo que pondría:** Una fotografía de las pirámides egipcias, la canción sería Resentida de ñengo flow.
