@@ -51,5 +51,11 @@ Voyager 1 en Wikipedia
 | Velocidad | 61.000 km/h |
 | Lo que tarda su señal en llegar | aproximadamente 24 horas |
 | Años de viaje | 49 años |
-![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
-*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+![En esta imagen s puede apreciar el Voyager](Voyager_probe.jpg){: width="300"}
+*PIE DE FOTO. Imagen: NASA, [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)*
+- **Lo que pondría:** Una fotografía de las pirámides egipcias, la canción sería Resentida de ñengo flow.
+- **En qué idioma:** Español.
+- **En qué formato:** Lo guardaría en un disco.
+
+---
+
