@@ -8,7 +8,7 @@ Desde pequeño me ha gustado el senderismo. He iniciado  este mundo gracias a mi
 <img width="1000" height="620" alt="56227" src="https://github.com/user-attachments/assets/431c1c43-60a8-45a8-8b1b-bf7a40ac5ba1" />
 
 
-...
+---
 ### Leo Messi Premio princesa- 02/10/2026
 
 
@@ -34,7 +34,7 @@ Ada Lovelace fue una matemática británica que vivió en el siglo XIX. Trabajó
 
 *Imagen: Antoine Claudet, [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=ada+lovelace&title=Special%3AMediaSearch&type=image)
 
-...
+---
 
 ### 27/11/2026 · Voyager 1
 
@@ -51,8 +51,10 @@ Voyager 1 en Wikipedia
 | Velocidad | 61.000 km/h |
 | Lo que tarda su señal en llegar | aproximadamente 24 horas |
 | Años de viaje | 49 años |
+
 ![En esta imagen s puede apreciar el Voyager](Voyager_probe.jpg){: width="300"}
-*PIE DE FOTO. Imagen: NASA, [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)*
+*Imagen: NASA, [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)*
+
 - **Lo que pondría:** Una fotografía de las pirámides egipcias, la canción sería Resentida de ñengo flow.
 - **En qué idioma:** Español.
 - **En qué formato:** Lo guardaría en un disco.
