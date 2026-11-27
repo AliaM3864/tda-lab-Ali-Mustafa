@@ -34,3 +34,22 @@ Ada Lovelace fue una matemática británica que vivió en el siglo XIX. Trabajó
 
 *Imagen: Antoine Claudet, [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=ada+lovelace&title=Special%3AMediaSearch&type=image)
 
+...
+
+### 27/11/2026 · Voyager 1
+
+27/11 · Voyager 1
+
+La Voyager 1 es una nave espacial de la NASA que fue lanzada el 5 de septiembre de 1977 para explorar los planetas exteriores.[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1) Ahora es el objeto creado por humanos que está más lejos de la Tierra. El 18 de noviembre de 2026 alcanzó una distancia de un día luz, por lo que las señales de radio tardan 24 horas en llegar. Una curiosidad es que lleva un disco de oro con imágenes, música y sonidos de nuestro planeta.
+
+Voyager 1 en Wikipedia
+
+| Dato | Voyager 1 |
+|---|---|
+| Lanzamiento | 05/09/2025 |
+| Distancia a la Tierra | 25.900 millones de kilómetros |
+| Velocidad | 61.000 km/h |
+| Lo que tarda su señal en llegar | aproximadamente 24 horas |
+| Años de viaje | 49 años |
+![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
